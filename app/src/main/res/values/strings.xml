@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pièce cachée</string>
+    <string name="qui_joue">Qui joue ?</string>
+    <string name="votre_nom">Votre nom</string>
+    <string name="commencer">Commencer</string>
+    <string name="nom_obligatoire">Écrivez un nom pour commencer</string>
+    <string name="deja_joueurs">Reprendre avec</string>
+    <string name="niveau_numero">Niveau %1$d</string>
+    <string name="niveau_verrouille">Niveau %1$d, verrouillé</string>
+    <string name="regle_niveau">%1$s, %2$s, %3$s</string>
+    <string name="jouer">Jouer</string>
+    <string name="historique">Historique</string>
+    <string name="changer_joueur">Changer de joueur</string>
+    <string name="retour">Retour</string>
+    <string name="regardez_la_piece">Regardez bien la pièce</string>
+    <string name="suivez_le_verre">Suivez le verre</string>
+    <string name="ou_est_la_piece">Où est la pièce ?\nTouchez un verre</string>
+    <string name="encore_un_essai">Ce verre est vide.\nChoisissez-en un autre</string>
+    <string name="niveau_gagne">Niveau %1$d gagné</string>
+    <string name="gagne_detail">Le niveau %1$d est débloqué.</string>
+    <string name="dernier_gagne">Tous les niveaux gagnés</string>
+    <string name="dernier_gagne_detail">Vous avez battu le niveau le plus difficile.</string>
+    <string name="perdu">La pièce était ailleurs</string>
+    <string name="perdu_detail">Vous restez au niveau %1$d.</string>
+    <string name="niveau_suivant">Niveau suivant</string>
+    <string name="reessayer">Réessayer</string>
+    <string name="rejouer">Rejouer</string>
+    <string name="accueil">Accueil</string>
+    <string name="parties">parties</string>
+    <string name="gagnees">gagnées</string>
+    <string name="reussite">de réussite</string>
+    <string name="pourcentage">%1$d %%</string>
+    <string name="historique_vide">Aucune partie pour le moment.\nJouez un niveau pour la voir ici.</string>
+    <string name="statut_gagnee">Gagnée</string>
+    <string name="statut_perdue">Perdue</string>
+    <string name="statut_en_cours">Non terminée</string>
+    <plurals name="verres">
+        <item quantity="one">%d verre</item>
+        <item quantity="many">%d verres</item>
+        <item quantity="other">%d verres</item>
+    </plurals>
+    <plurals name="echanges">
+        <item quantity="one">%d échange</item>
+        <item quantity="many">%d échanges</item>
+        <item quantity="other">%d échanges</item>
+    </plurals>
+    <plurals name="essais">
+        <item quantity="one">%d essai</item>
+        <item quantity="many">%d essais</item>
+        <item quantity="other">%d essais</item>
+    </plurals>
+</resources>

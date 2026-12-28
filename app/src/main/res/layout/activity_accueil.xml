@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/racine"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:minHeight="64dp"
+            android:paddingStart="24dp"
+            android:paddingEnd="12dp">
+
+            <TextView
+                android:id="@+id/nomJoueur"
+                style="@style/Titre"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textSize="22sp" />
+
+            <TextView
+                android:id="@+id/boutonJoueur"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="?android:attr/selectableItemBackground"
+                android:gravity="center"
+                android:minHeight="48dp"
+                android:paddingHorizontal="12dp"
+                android:text="@string/changer_joueur"
+                android:textColor="@color/ivoire_doux"
+                android:textSize="15sp" />
+        </LinearLayout>
+
+        <com.example.deviner.presentation.view.TableView
+            android:id="@+id/table"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:importantForAccessibility="no"
+            android:minHeight="230dp"
+            android:paddingHorizontal="16dp" />
+
+        <TextView
+            android:id="@+id/titreNiveau"
+            style="@style/Titre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="24dp"
+            android:accessibilityHeading="true"
+            android:textSize="44sp" />
+
+        <TextView
+            android:id="@+id/regleNiveau"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="24dp"
+            android:textColor="@color/ivoire_doux"
+            android:textSize="17sp" />
+
+        <GridLayout
+            android:id="@+id/grilleNiveaux"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="20dp"
+            android:layout_marginTop="20dp"
+            android:columnCount="5" />
+
+        <Button
+            android:id="@+id/boutonJouer"
+            style="@style/Bouton"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="20dp"
+            android:text="@string/jouer" />
+
+        <Button
+            android:id="@+id/boutonHistorique"
+            style="@style/Bouton.Discret"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="12dp"
+            android:text="@string/historique" />
+    </LinearLayout>
+</ScrollView>

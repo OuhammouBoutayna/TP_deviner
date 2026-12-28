@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/tapis</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:textColorPrimary">@color/ivoire</item>
+        <item name="android:textColor">@color/ivoire</item>
+        <item name="colorAccent">@color/laiton</item>
+        <item name="colorControlHighlight">#33F5ECD9</item>
+        <item name="android:fontFamily">@font/texte</item>
+        <item name="fontFamily">@font/texte</item>
+    </style>
+    <style name="Titre">
+        <item name="android:fontFamily">@font/titre</item>
+        <item name="fontFamily">@font/titre</item>
+        <item name="android:textColor">@color/ivoire</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+    <style name="Bouton" parent="Widget.AppCompat.Button.Borderless">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:background">@drawable/bouton_principal</item>
+        <item name="android:textColor">@color/tapis</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:fontFamily">@font/titre</item>
+        <item name="fontFamily">@font/titre</item>
+    </style>
+    <style name="Bouton.Discret">
+        <item name="android:background">@drawable/bouton_discret</item>
+        <item name="android:textColor">@color/ivoire</item>
+        <item name="android:fontFamily">@font/texte</item>
+        <item name="fontFamily">@font/texte</item>
+    </style>
+</resources>

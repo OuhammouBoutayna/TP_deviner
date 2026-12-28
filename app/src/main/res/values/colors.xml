@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tapis">#0D3A32</color>
+    <color name="tapis_clair">#1E6354</color>
+    <color name="tapis_relief">#17493F</color>
+    <color name="trait">#33F5ECD9</color>
+    <color name="ivoire">#F5ECD9</color>
+    <color name="ivoire_doux">#B9CEC2</color>
+    <color name="laque">#C63D2B</color>
+    <color name="laque_claire">#EF8068</color>
+    <color name="laque_sombre">#6F1C13</color>
+    <color name="laiton">#EDBD5C</color>
+    <color name="laiton_sombre">#9A6A1C</color>
+    <color name="corail">#FFA18C</color>
+</resources>

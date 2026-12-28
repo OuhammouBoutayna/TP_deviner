@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conception du jeu : diagramme de classes</title>
+<style>
+body{margin:0;background:#fff;color:#1c2536;font:16px/1.5 "Segoe UI",system-ui,sans-serif}
+main{max-width:1200px;margin:auto;padding:32px 20px 56px}
+h1{font-size:28px;line-height:1.2;margin:0 0 6px} h2{font-size:20px;margin:32px 0 12px} p{margin:0 0 20px;max-width:70ch}
+.d{overflow-x:auto;border:1px solid #cfd6e2} svg{display:block;width:100%;min-width:860px}
+.l{fill:none;stroke:#1c2536;stroke-width:1.8} .b{fill:#fff;stroke:#27439b;stroke-width:2} .h{fill:#27439b}
+.n{fill:#fff;font-size:20px;font-weight:600} .a{font:17px Consolas,monospace;fill:#1c2536} .m{font-size:18px;font-weight:600;fill:#1c2536}
+.t{overflow-x:auto} table{border-collapse:collapse;width:100%;min-width:760px} th,td{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-bottom:1px solid #cfd6e2} th{border-bottom:2px solid #27439b} td:first-child{font-weight:600;width:24%} ul{margin:0;padding-left:20px;max-width:80ch} li{margin-bottom:6px} h3{font-size:17px;margin:24px 0 8px}
+.k{fill:none;stroke:#1c2536;stroke-width:1.5;stroke-dasharray:5 4} .o{fill:#fff6d6;stroke:#8a6d1a;stroke-width:1.5} .c{font-size:16px;fill:#1c2536} pre{background:#f2f4f8;padding:14px;overflow-x:auto;font:15px/1.5 Consolas,monospace}
+dl{display:grid;grid-template-columns:190px 1fr;gap:10px 20px;margin:0;max-width:900px} dt{font-weight:600} dd{margin:0}
+@media(max-width:600px){dl{grid-template-columns:1fr;gap:2px} dd{margin-bottom:12px}}
+</style></head><body><main>
+<h1>Jeu de la pièce cachée : diagramme de classes</h1>
+<h2>Version 1 : conception du tableau</h2>
+<p>Conception du tableau, avec l'attribut num ajouté à la classe Verre. Le symbole * remplace ∞, et 2 remplace 2..2.</p>
+<div class="d"><svg viewBox="0 0 1190 610" role="img" aria-label="Diagramme de classes : Joueur, Partie, Verre, Niveau, Tentative, Rotation">
+<path class="l" d="M260 129H470"/>
+<path class="l" d="M690 103H930"/>
+<path class="l" d="M260 482H365V170H470"/>
+<path class="l" d="M580 198V400"/>
+<path class="l" d="M690 456H810V130H930"/>
+<path class="l" d="M1040 172V400"/>
+<text class="m" x="270" y="119" text-anchor="start">1</text>
+<text class="m" x="460" y="119" text-anchor="end">*</text>
+<text class="m" x="698" y="93" text-anchor="start">0..1</text>
+<text class="m" x="922" y="93" text-anchor="end">{ordered} 2..5</text>
+<text class="m" x="270" y="472" text-anchor="start">1</text>
+<text class="m" x="460" y="192" text-anchor="end">*</text>
+<text class="m" x="590" y="220" text-anchor="start">1</text>
+<text class="m" x="590" y="388" text-anchor="start">0..*</text>
+<text class="m" x="698" y="446" text-anchor="start">0..*</text>
+<text class="m" x="922" y="152" text-anchor="end">1</text>
+<text class="m" x="1050" y="194" text-anchor="start">2</text>
+<text class="m" x="1050" y="388" text-anchor="start">0..*</text>
+<rect class="b" x="40" y="60" width="220" height="138"/><path class="h" d="M40 60h220v44h-220z"/><text class="n" x="150" y="89" text-anchor="middle">Joueur</text>
+<text class="a" x="56" y="131">- id</text>
+<text class="a" x="56" y="157">- nom</text>
+<text class="a" x="56" y="183">- niveau_actuel</text>
+<rect class="b" x="470" y="60" width="220" height="138"/><path class="h" d="M470 60h220v44h-220z"/><text class="n" x="580" y="89" text-anchor="middle">Partie</text>
+<text class="a" x="486" y="131">- id</text>
+<text class="a" x="486" y="157">- status</text>
+<text class="a" x="486" y="183">- date</text>
+<rect class="b" x="930" y="60" width="220" height="112"/><path class="h" d="M930 60h220v44h-220z"/><text class="n" x="1040" y="89" text-anchor="middle">Verre</text>
+<text class="a" x="946" y="131">- num</text>
+<text class="a" x="946" y="157">- has_piece</text>
+<rect class="b" x="40" y="400" width="220" height="164"/><path class="h" d="M40 400h220v44h-220z"/><text class="n" x="150" y="429" text-anchor="middle">Niveau</text>
+<text class="a" x="56" y="471">- niveau</text>
+<text class="a" x="56" y="497">- nbr_verre</text>
+<text class="a" x="56" y="523">- speed</text>
+<text class="a" x="56" y="549">- nbr_rotation</text>
+<rect class="b" x="470" y="400" width="220" height="112"/><path class="h" d="M470 400h220v44h-220z"/><text class="n" x="580" y="429" text-anchor="middle">Tentative</text>
+<text class="a" x="486" y="471">- id</text>
+<text class="a" x="486" y="497">- numero</text>
+<rect class="b" x="930" y="400" width="220" height="86"/><path class="h" d="M930 400h220v44h-220z"/><text class="n" x="1040" y="429" text-anchor="middle">Rotation</text>
+<text class="a" x="946" y="471">- order</text>
+</svg></div>
+<h2>Lecture des associations</h2>
+<dl><dt>Joueur – Partie</dt><dd>Un joueur joue plusieurs parties ; une partie appartient à un seul joueur. L'historique, ce sont les parties du joueur.</dd>
+<dt>Niveau – Partie</dt><dd>Une partie se joue à un seul niveau, qui fixe le nombre de verres, la vitesse et le nombre de rotations.</dd>
+<dt>Partie – Verre</dt><dd>Une partie utilise 2 à 5 verres, dans un ordre défini. Un verre est lié à une partie au plus.</dd>
+<dt>Partie – Tentative</dt><dd>Une partie peut avoir zéro, une ou plusieurs tentatives ; chaque tentative concerne une seule partie.</dd>
+<dt>Tentative – Verre</dt><dd>Une tentative désigne un seul verre ; un verre peut être désigné par plusieurs tentatives.</dd>
+<dt>Verre – Rotation</dt><dd>Une rotation échange exactement 2 verres ; un verre peut participer à plusieurs rotations.</dd></dl>
+<h2>Version 2 : conception validée</h2>
+<div class="d"><svg viewBox="0 0 1190 650" role="img" aria-label="Diagramme de classes, version 2"><path class="l" d="M260 129H470"/><path class="l" d="M690 85H930"/><path class="l" d="M690 130H930"/><path class="l" d="M260 482H365V170H470"/><path class="l" d="M690 456H810V290H980V146"/><path class="l" d="M1090 146V400"/><path d="M690 85l11 -7l11 7l-11 7z" fill="#1c2536"/><path class="k" d="M800 130V87M795 95L800 86L805 95M580 538V560M1040 486V540"/><text class="m" x="270" y="119" text-anchor="start">1</text><text class="m" x="460" y="119" text-anchor="end">*</text><text class="m" x="716" y="75" text-anchor="start">1</text><text class="m" x="922" y="75" text-anchor="end">{ordered} 2..5</text><text class="m" x="698" y="152" text-anchor="start">0..1</text><text class="m" x="922" y="152" text-anchor="end">verre_piece 1</text><text class="m" x="808" y="114" text-anchor="start">{subset}</text><text class="m" x="270" y="472" text-anchor="start">1</text><text class="m" x="460" y="192" text-anchor="end">*</text><text class="m" x="698" y="446" text-anchor="start">0..*</text><text class="m" x="972" y="170" text-anchor="end">1</text><text class="m" x="1100" y="168" text-anchor="start">2</text><text class="m" x="1100" y="388" text-anchor="start">0..*</text><rect class="b" x="40" y="60" width="220" height="138"/><path class="h" d="M40 60h220v44h-220z"/><text class="n" x="150" y="89" text-anchor="middle">Joueur</text><text class="a" x="56" y="131">- id</text><text class="a" x="56" y="157">- nom</text><text class="a" x="56" y="183">- niveau_actuel</text><rect class="b" x="470" y="60" width="220" height="138"/><path class="h" d="M470 60h220v44h-220z"/><text class="n" x="580" y="89" text-anchor="middle">Partie</text><text class="a" x="486" y="131">- id</text><text class="a" x="486" y="157">- status</text><text class="a" x="486" y="183">- date_debut</text><rect class="b" x="930" y="60" width="220" height="86"/><path class="h" d="M930 60h220v44h-220z"/><text class="n" x="1040" y="89" text-anchor="middle">Verre</text><text class="a" x="946" y="131">- num</text><rect class="b" x="40" y="400" width="220" height="190"/><path class="h" d="M40 400h220v44h-220z"/><text class="n" x="150" y="429" text-anchor="middle">Niveau</text><text class="a" x="56" y="471">- niveau</text><text class="a" x="56" y="497">- nbr_verre</text><text class="a" x="56" y="523">- speed</text><text class="a" x="56" y="549">- nbr_rotation</text><text class="a" x="56" y="575">- nbr_tentative</text><rect class="b" x="470" y="400" width="220" height="138"/><path class="h" d="M470 400h220v44h-220z"/><text class="n" x="580" y="429" text-anchor="middle">Tentative</text><text class="a" x="486" y="471">- id</text><text class="a" x="486" y="497">- numero</text><text class="a" x="486" y="523">- date</text><rect class="b" x="930" y="400" width="220" height="86"/><path class="h" d="M930 400h220v44h-220z"/><text class="n" x="1040" y="429" text-anchor="middle">Rotation</text><text class="a" x="946" y="471">- order</text><path class="o" d="M440 560h256l14 14v30h-270z"/><text class="c" x="454" y="586">{numero unique par partie}</text><path class="o" d="M770 540h366l14 14v54h-380z"/><text class="c" x="784" y="566">{les 2 verres sont dans la même partie}</text><text class="c" x="784" y="590">{order unique par partie}</text></svg></div>
+<h2>Ce qui change</h2>
+<dl><dt>1. Plusieurs tentatives</dt><dd>On garde 0..*. L'attribut numero devient utile : il donne l'ordre des essais. Il faut une limite, sinon le joueur finit toujours par trouver : nbr_tentative dans Niveau, plus petit que nbr_verre.</dd>
+<dt>2. Le verre qui contient la pièce</dt><dd>has_piece est supprimé et remplacé par une deuxième association Partie – Verre, avec le rôle verre_piece. La cardinalité est 1 côté Verre, mais 0..1 côté Partie : avec 1 des deux côtés, tous les verres contiendraient la pièce. {subset} indique que ce verre fait partie des verres de la partie.</dd>
+<dt>3. Le verre choisi est dans la bonne partie</dt><dd>L'association Tentative – Partie est retirée. La partie d'une tentative est celle du verre choisi, donc l'erreur devient impossible et aucune contrainte n'est nécessaire. Cela exige qu'un verre appartienne à exactement une partie, d'où la composition.</dd>
+<dt>4. Rotation et la relation cyclique</dt><dd>Aucun lien Rotation – Partie : on retrouve la partie en passant par les verres, donc ce lien serait redondant et créerait le cycle. Il reste une contrainte, écrite dans une note : les deux verres sont dans la même partie.</dd>
+<dt>5. Les dates</dt><dd>date_debut dans Partie indique quand la partie commence, même si le joueur ne fait aucune tentative. date dans Tentative indique quand le joueur choisit un verre.</dd></dl>
+<h3>Les contraintes écrites en OCL</h3>
+<pre>-- Le verre qui contient la pièce est un verre de la partie ({subset})
+context Partie inv: self.verres->includes(self.verre_piece)
+
+-- Les deux verres d'une rotation sont dans la même partie
+context Rotation inv: self.verres.partie->asSet()->size() = 1
+
+-- Seulement si on gardait l'association Tentative – Partie
+context Tentative inv: self.partie.verres->includes(self.verre)</pre>
+<h3>Autres améliorations possibles</h3><div class="t"><table><tr><th>Élément</th><th>Problème</th><th>Correction proposée</th></tr><tr><td>nbr_verre et les verres de la partie</td><td>Le nombre de verres créés peut être différent de celui prévu par le niveau.</td><td>Ajouter la contrainte : nombre de verres = nbr_verre du niveau.</td></tr>
+<tr><td>niveau_actuel dans Joueur</td><td>C'est une simple valeur : elle peut désigner un niveau qui n'existe pas.</td><td>La remplacer par une association Joueur – Niveau (* – 1).</td></tr>
+<tr><td>status dans Partie</td><td>Gagné ou perdu se déduit déjà des tentatives et de verre_piece : les deux peuvent se contredire.</td><td>Le garder pour l'état en cours et l'historique, mais le mettre à jour à chaque tentative.</td></tr>
+<tr><td>Noms des attributs</td><td>Le français et l'anglais sont mélangés : status, speed, order.</td><td>Choisir une seule langue, par exemple statut, vitesse, ordre.</td></tr></table></div>
+</main></body></html>
